@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schemas.anthropic.com/mcpb/manifest-0.1.json",
+  "manifest_version": "0.1",
+  "name": "mcp-n8n",
+  "version": "1.0.0",
+  "description": "N8N MCP Extension - Complete control over N8N workflows and services",
+  "author": {
+    "name": "Claude",
+    "email": "noreply@anthropic.com"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "binary",
+    "entry_point": "./n8n-mcp-server.exe",
+    "mcp_config": {
+      "command": "./n8n-mcp-server.exe",
+      "args": []
+    }
+  },
+  "tools": [
+    {
+      "name": "n8n-manage",
+      "description": "Complete N8N management - start/stop service, execute workflows, manage instances"
+    }
+  ],
+  "compatibility": {
+    "platforms": ["win32"],
+    "architecture": ["x64"],
+    "mcp_version": ">=2024-11-05"
+  },
+  "keywords": [
+    "n8n",
+    "workflow",
+    "automation",
+    "management",
+    "api"
+  ]
+}
